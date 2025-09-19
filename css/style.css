@@ -1,0 +1,334 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--colors-neutral-900, #02012C);
+}
+
+header nav .container {
+  max-width: 1216px;
+  margin: 0 auto;
+}
+header nav .container .navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 48px;
+}
+header nav .container .navigation .title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header nav .container .navigation .title p {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+header nav .container .navigation .btn {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 0;
+  gap: 10px;
+  color: #FFFFFF;
+  background: var(--colors-neutral-800, #262540);
+}
+header .container h1 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 52px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+  margin-top: 64px;
+}
+header .container .btns {
+  width: 656px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 64px;
+}
+header .container .btns .inputs {
+  width: 526px;
+  height: 56px;
+  gap: 16px;
+  opacity: 1;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  background: #262540;
+}
+header .container .btns .inputs img {
+  margin-left: 24px;
+}
+header .container .btns .inputs input {
+  max-width: 100%;
+  background: transparent;
+  color: #FFFFFF;
+  border: 0;
+  outline: 0;
+}
+header .container .btns .btn1 {
+  font-family: "DM Sans" sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  border-radius: 12px;
+  padding: 16px 24px;
+  border: 0;
+  color: #FFFFFF;
+  background: var(--colors-blue-500, #4658D9);
+}
+
+section .container {
+  max-width: 1216px;
+  margin: 0 auto;
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .container .wrapper .air {
+  width: 800px;
+  height: 286px;
+  opacity: 1;
+  border-radius: 20px;
+  background-image: url("../img/bgimg.png");
+  display: flex;
+  align-items: center;
+}
+section .container .wrapper .air .text {
+  margin-left: 24px;
+}
+section .container .wrapper .air .text h4 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 28px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+}
+section .container .wrapper .air .text p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  opacity: 80%;
+  margin-top: 12px;
+}
+section .container .wrapper .air img {
+  margin-left: 239px;
+}
+section .container .wrapper .air h2 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-style: Italic;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #FFFFFF;
+  margin-left: 20px;
+  margin-right: 24px;
+}
+section .container .wrapper .cards {
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+section .container .wrapper .cards .card {
+  width: 182px;
+  height: 118px;
+  opacity: 1;
+  border-radius: 12px;
+  background: #262540;
+}
+section .container .wrapper .cards .card p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #D4D3D9;
+  padding-top: 20px;
+  margin-left: 20px;
+}
+section .container .wrapper .cards .card h3 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-top: 24px;
+  margin-left: 20px;
+}
+section .container .wrapper .week {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-top: 48px;
+}
+section .container .wrapper .cards1 {
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+section .container .wrapper .cards1 .card1 {
+  width: 101px;
+  height: 165px;
+  -moz-column-gap: 16px;
+       column-gap: 16px;
+  opacity: 1;
+  border-radius: 12px;
+  border-width: 1px;
+  background: #262540;
+}
+section .container .wrapper .cards1 .card1 h4 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+  padding-top: 16px;
+}
+section .container .wrapper .cards1 .card1 img {
+  margin-top: 16px;
+  margin-left: 19px;
+}
+section .container .wrapper .cards1 .card1 .title1 {
+  display: flex;
+  justify-content: space-between;
+}
+section .container .wrapper .cards1 .card1 .title1 p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--colors-neutral-200, #D4D3D9);
+  margin-top: 16px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+section .container .weather {
+  width: 384px;
+  height: 693px;
+  gap: 16px;
+  opacity: 1;
+  border-radius: 20px;
+  background: #262540;
+}
+section .container .weather .box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+section .container .weather .box h5 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-left: 24px;
+}
+section .container .weather .box .btn2 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+  background: var(--colors-neutral-600, #3C3B5E);
+  border-radius: 8px;
+  padding: 9px 16px;
+  border: 0;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 24px;
+}
+section .container .weather .card2 {
+  width: 336px;
+  margin: 0 auto;
+  height: 60px;
+  gap: 8px;
+  opacity: 1;
+  border-radius: 8px;
+  border-width: 1px;
+  background: #302F4A;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+}
+section .container .weather .card2 img {
+  width: 40px;
+  height: 40px;
+  margin-left: 12px;
+}
+section .container .weather .card2 p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+section .container .weather .card2 .gradus {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+  margin-left: 175px;
+}
